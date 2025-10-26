@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WorkflowX | AI Automation Agency - Optimizando Clínicas Dentales</title>
+    <link rel="icon" href="/favicon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* CSS Básico para un diseño limpio y moderno */
+        :root {
+            --color-fondo-oscuro: #ffffff; /* CAMBIADO: Blanco base */
+            --color-texto-claro: #333333;  /* CAMBIADO: Gris oscuro para texto principal */
+            --color-acento-azul: #007bff; /* Azul vibrante */
+            --color-acento-morado: #8a2be2; /* Morado vibrante */
+            --color-resaltado: #3498db; /* Azul complementario */
+            --color-sombra: rgba(0, 0, 0, 0.1); /* Sombra más sutil */
+            --color-borde-suave: #e0e0e0; /* Borde muy claro */
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--color-fondo-oscuro);
+            color: var(--color-texto-claro);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+        .container {
+            max-width: 960px;
+            width: 90%;
+            margin: 40px auto;
+            padding: 40px;
+            background: #f9f9f9; /* Fondo del contenedor más claro */
+            border-radius: 15px;
+            box-shadow: 0 5px 20px var(--color-sombra);
+            border: 1px solid var(--color-borde-suave);
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Estilo para el fondo abstracto (se adapta al modo claro) */
+        .background-effect {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at top left, rgba(0, 123, 255, 0.05), transparent 50%),
+                        radial-gradient(circle at bottom right, rgba(138, 43, 226, 0.05), transparent 50%);
+            z-index: 0;
+            border-radius: 15px;
+        }
+
+        header {
+            text-align: center;
+            padding-bottom: 30px;
+            border-bottom: 2px solid var(--color-borde-suave);
+            margin-bottom: 40px;
+            position: relative;
+            z-index: 2;
+        }
+        .logo-container {
+            margin-bottom: 20px;
+        }
+        .logo {
+            max-width: 200px;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+        header h1 {
+            color: var(--color-texto-claro);
+            font-size: 2.8em;
+            margin-bottom: 10px;
+            letter-spacing: 0.5px;
+            font-weight: 700;
+        }
+        header p {
+            font-size: 1.3em;
+            color: var(--color-resaltado);
+            opacity: 0.9;
+            font-weight: 300;
+        }
+
+        .content {
+            display: flex;
+            gap: 50px;
+            flex-wrap: wrap;
+            margin-bottom: 40px;
+            position: relative;
+            z-index: 2;
+        }
+        .section {
+            flex: 1;
+            min-width: 300px;
+            padding: 25px;
+            border-radius: 10px;
+            background-color: #ffffff; /* Fondo de sección blanco */
+            box-shadow: 0 5px 15px var(--color-sombra);
+            border: 1px solid var(--color-borde-suave);
+        }
+        .section h2 {
+            color: var(--color-acento-morado); /* Morado para títulos de sección */
+            border-bottom: 3px solid var(--color-acento-azul); /* Azul para el subrayado */
+            display: inline-block;
+            padding-bottom: 8px;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+            font-weight: 600;
+        }
+        .problem-list li, .solution-section ol li {
+            margin-bottom: 12px;
+            list-style: none;
+            position: relative;
+            padding-left: 25px;
+        }
+        .problem-list li::before {
+            content: '❌';
+            position: absolute;
+            left: 0;
+            color: var(--color-acento-morado);
+            font-size: 1.1em;
+        }
+        .solution-section ol li::before {
+            content: '✅';
+            position: absolute;
+            left: 0;
+            color: var(--color-acento-azul);
+            font-size: 1.1em;
+        }
+        .solution-section p.bold-text {
+            font-weight: 600;
+            color: var(--color-resaltado);
+            margin-top: 25px;
+            font-size: 1.1em;
+        }
+
+        .cta-box {
+            background: linear-gradient(45deg, var(--color-acento-morado), var(--color-acento-azul)); /* Degradado llamativo */
+            padding: 40px;
+            border-radius: 12px;
+            text-align: center;
+            margin-top: 50px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+            position: relative;
+            z-index: 2;
+        }
+        .cta-box h3 {
+            margin-
